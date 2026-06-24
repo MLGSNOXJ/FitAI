@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+# IDE
+.vscode/
+.idea/
+# Go
+*.exe
+*.test
+vendor/
+# Vue/Node
+node_modules/
+dist/
+*.local
+# Docker/Env
+*.log
+.env
